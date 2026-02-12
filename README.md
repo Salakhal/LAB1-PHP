@@ -78,5 +78,19 @@ Cette architecture améliore :
     <img width="1322" height="405" alt="image" src="https://github.com/user-attachments/assets/5ebe1205-a838-4d00-a746-db257963baa0" />
 
 
-**Réalisé par : Salma LAKHAL**
-**Année universitaire : 2025/2026**
+
+
+## 👤 Auteur
+
+* **École Normale Supérieure de Marrakech**
+  
+* **Réalisé par :** SALMA LAKHAL
+  
+* **Filière  :** CLE_INFO_S5
+  
+* **Année universitaire :** 2025/2026
+  
+* **Encadré par :** Pr. Mohamed LACHGAR
+
+
+  
